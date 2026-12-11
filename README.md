@@ -55,6 +55,7 @@
 * [CV Compiler](https://cvcompiler.com) — Tech resume analyzer and optimizer for software engineers. **🌐 🤖 💼**
 * [Standard Resume](https://standardresume.co) — Clean, modern resume builder with beautiful templates. **🆓 🌐 💼**
 * [Kickresume](https://www.kickresume.com) — AI-powered resume builder with ATS-friendly templates. **🌐 🤖 💼**
+* [Doc Tool Shed](https://doctoolshed.com/resume/) — Browser-based résumé builder with a live preview, editable Word and PDF downloads, and no registration. **🆓 🌐**
 
 [⬆️ Back to top](#-table-of-contents)
 
