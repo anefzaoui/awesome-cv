@@ -206,6 +206,7 @@
 ## 🤖 AI & Optimization Tools
 
 * [Jobscan](https://www.jobscan.co) — ATS optimization tool that compares your resume against job descriptions. **🤖 💼**
+* [One Platform ATS Checker](https://oneplatformcareers.com/tools/ats-checker) — Compare a résumé with a job description without signing up and reproduce a scoring example with a sample file. **🆓 🌐**
 * [Resume Worded](https://resumeworded.com) — AI-powered resume review and optimization. **🤖 💼**
 * [Rezi](https://www.rezi.ai) — AI resume builder with ATS optimization. **🤖 💼**
 * [Enhancv](https://enhancv.com) — Resume builder with content suggestions and ATS checking. **🌐 🤖 💼**
