@@ -49,6 +49,7 @@
 * [FlowCV](https://flowcv.com) — Modern resume builder with sleek templates, instant previews, and unlimited free downloads for your first resume. **🆓 🌐 💼**
 * [OpenResume](https://www.open-resume.com) — Browser-based resume builder and parser. No sign-up, ATS-focused, and open source. **🟢 🆓 🌐 💼**
 * [Resume Craft](https://resumecraft.org) — Inspired by OpenResume, runs client-side for full privacy. **🟢 🆓 🌐 💼**
+* [Resume Builder by Z-AX](https://play.google.com/store/apps/details?id=com.play3rs.resumebuilder) : Android app for drafting and previewing a CV, with paid PDF export and in-app purchases. **💼**
 * [Resumake](https://resumake.io) — Generates LaTeX-style PDFs from simple form inputs. **🟢 🆓 🌐**
 * [ResumeLM](https://resumelm.com) — AI assistant, ATS checker, and cover letter generator. Free and open source. **🟢 🆓 🌐 🤖**
 * [JSON Resume](https://jsonresume.org) — Open source initiative to create a JSON-based standard for resumes. **🟢 🆓 🌐 🛠**
